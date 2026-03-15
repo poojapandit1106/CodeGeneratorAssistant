@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Generated Code</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:linear-gradient(135deg,#020617,#1e293b);
+color:white;
+padding:40px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+}
+
+h1{
+text-align:center;
+margin-bottom:10px;
+}
+
+.language{
+text-align:center;
+margin-bottom:30px;
+font-size:18px;
+color:#38bdf8;
+}
+
+.code-box{
+background:#020617;
+padding:25px;
+border-radius:10px;
+white-space:pre-wrap;
+font-family:monospace;
+overflow:auto;
+box-shadow:0 10px 30px rgba(0,0,0,0.7);
+}
+
+.buttons{
+text-align:center;
+margin-top:25px;
+}
+
+button{
+padding:12px 25px;
+margin:5px;
+border:none;
+background:#3b82f6;
+color:white;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#2563eb;
+}
+
+</style>
+
+<script>
+
+function copyCode(){
+
+let text = document.getElementById("code").innerText
+
+navigator.clipboard.writeText(text)
+
+alert("Code Copied!")
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🧠 Generated Code</h1>
+
+<div class="language">
+Language: {{language}}
+</div>
+
+<div class="code-box" id="code">
+{{ result }}
+</div>
+
+<div class="buttons">
+
+<button onclick="copyCode()">Copy Code</button>
+
+<a href="/"><button>Generate Another</button></a>
+
+</div>
+
+</div>
+
+</body>
+</html>
